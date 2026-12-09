@@ -74,34 +74,13 @@ header{position:sticky;top:0;z-index:20;background:light-dark(#ffffffee,#0b1220e
 <div class="cta"><a class="btn p" href="#contact" data-i="h3">Get a free consultation</a><a class="btn g" href="#projects" data-i="h4">See our work</a></div>
 <div class="trust"><span data-i="a3">Dubai Police</span><span data-i="a4">Sharjah Police</span><span data-i="a5">Ajman Police</span></div>
 </div>
-<div class="scene" aria-hidden="true">
-<svg viewBox="0 0 640 440">
-<defs>
-<linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f4c86"/><stop offset="1" stop-color="#0f2a52"/></linearGradient>
-<linearGradient id="rk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#172a4c"/><stop offset="1" stop-color="#0c1a33"/></linearGradient>
-<clipPath id="fc"><rect x="4" y="4" width="120" height="72" rx="4"/></clipPath><g id="feed"><rect width="128" height="80" rx="6" fill="url(#scr)"/><rect x="4" y="4" width="120" height="72" rx="4" fill="#0a1c38"/><path d="M10 64 40 40 62 54 86 30 118 58v14H10z" fill="#2a5d9c" opacity=".7"/><g clip-path="url(#fc)"><rect class="scan" x="4" y="0" width="120" height="6" fill="#22c3e6" opacity=".35"/></g><circle cx="114" cy="12" r="3" fill="#e84d4d" class="blink"/><rect x="10" y="8" width="30" height="5" rx="2" fill="#5f86bd" opacity=".7"/></g>
-</defs>
-<ellipse cx="320" cy="418" rx="300" ry="16" fill="#000" opacity=".25"/>
-<rect x="40" y="150" width="440" height="260" rx="14" fill="#0b1830" stroke="#2c4a7a"/>
-<rect x="40" y="150" width="440" height="6" rx="3" fill="#3b6fb6" opacity=".6"/>
-<use href="#feed" x="60" y="172"/><use href="#feed" x="196" y="172"/><use href="#feed" x="332" y="172"/>
-<use href="#feed" x="60" y="262"/><use href="#feed" x="196" y="262"/><use href="#feed" x="332" y="262"/>
-<rect x="60" y="356" width="400" height="36" rx="8" fill="#13274a"/>
-<circle cx="84" cy="374" r="6" fill="#22c3e6"/><rect x="100" y="369" width="120" height="10" rx="5" fill="#2a4c80"/><rect x="380" y="368" width="64" height="12" rx="6" fill="#22c3e6" opacity=".8"/>
-<rect x="500" y="170" width="110" height="240" rx="10" fill="url(#rk)" stroke="#2c4a7a"/>
-<g fill="#24406e"><rect x="512" y="186" width="86" height="18" rx="3"/><rect x="512" y="214" width="86" height="18" rx="3"/><rect x="512" y="242" width="86" height="18" rx="3"/><rect x="512" y="270" width="86" height="18" rx="3"/><rect x="512" y="298" width="86" height="18" rx="3"/></g>
-<g fill="#f08a3c"><rect x="518" y="192" width="5" height="6"/><rect x="527" y="192" width="5" height="6"/><rect x="536" y="192" width="5" height="6"/><rect x="545" y="192" width="5" height="6"/><rect x="518" y="248" width="5" height="6"/><rect x="527" y="248" width="5" height="6"/><rect x="536" y="248" width="5" height="6"/></g>
-<g fill="#22c3e6"><circle cx="588" cy="223" r="2.5" class="blink"/><circle cx="580" cy="223" r="2.5"/><circle cx="588" cy="279" r="2.5"/><circle cx="580" cy="279" r="2.5" class="blink"/></g>
-<rect x="512" y="330" width="86" height="64" rx="4" fill="#0f2140"/><path d="M520 344h70M520 356h70M520 368h70M520 380h70" stroke="#2a4c80" stroke-width="3"/>
-<g class="sweep">
-<path d="M530 92 330 150 470 150Z" fill="#22c3e6" opacity=".12"/>
-<rect x="500" y="40" width="14" height="40" rx="4" fill="#9fb3d1"/>
-<path d="M470 70h110a14 14 0 0 1 14 14v6a14 14 0 0 1-14 14H470a14 14 0 0 1-14-14v-6a14 14 0 0 1 14-14z" fill="#e8eef8"/>
-<path d="M470 70h110a14 14 0 0 1 14 14v2H456v-2a14 14 0 0 1 14-14z" fill="#ffffff"/>
-<circle cx="476" cy="87" r="13" fill="#1b2d52"/><circle cx="476" cy="87" r="7" fill="#2f6fc0"/><circle cx="473" cy="84" r="2.5" fill="#cfe4ff"/>
-</g>
-<rect x="490" y="30" width="34" height="14" rx="3" fill="#6d82a6"/>
-</svg>
+<div class="scene rs" aria-hidden="true">
+<div class="mon"><div class="scr"><img src="img/live-wall.webp" alt=""><i class="glare"></i><i class="scanl"></i>
+<span class="rec"><b></b>REC · LIVE</span><span class="clk" id="clk">00:00:00</span><span class="chn">CH 01–34 · NVR 1</span></div>
+<div class="neck"></div><div class="base"></div></div>
+<div class="camcard"><img src="img/hikvision-tandemvu.webp" alt=""></div>
+<div class="stat s1"><b>24/7</b><span>Live monitoring</span></div>
+<div class="stat s2"><i></i><span>All cameras online</span></div>
 </div>
 </div></section>
 
@@ -463,9 +442,31 @@ document.querySelectorAll('.band:not(.hero) h2,.badge,.svc,.pj,.steps li,.chk li
 @media (prefers-reduced-motion:reduce){#net,.orb{display:none}.hero h1{color:#fff;background:none}}
 @media(min-width:901px){.links{flex-wrap:nowrap}.links a{padding:10px 10px;white-space:nowrap}}
 .logo{border-radius:10px;box-shadow:0 4px 14px #0d1a3530;aspect-ratio:1130/452;object-fit:cover;image-rendering:auto}header .logo{height:84px!important;margin:4px 0}@media(max-width:700px){header .logo{height:62px!important}}footer .logo{height:72px;box-shadow:0 6px 20px #0006}
+.rs{position:relative;aspect-ratio:16/12!important;filter:none!important}
+.mon{position:absolute;left:0;right:10%;top:12%}
+.scr{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#05080f;border:10px solid #0b0f17;box-shadow:0 0 0 1px #2c3b55,0 40px 80px #000a,0 0 60px #22c3e633}
+.scr img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.05) contrast(1.05);animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.08) translate(-2%,1%)}}
+.glare{position:absolute;inset:0;background:linear-gradient(120deg,#ffffff22 0,#ffffff08 30%,transparent 45%)}
+.scanl{position:absolute;inset:0;background:repeating-linear-gradient(0deg,#0000 0 3px,#00000014 3px 4px);pointer-events:none}
+.scr::after{content:"";position:absolute;left:0;right:0;height:18%;top:-20%;background:linear-gradient(#22c3e600,#22c3e622,#22c3e600);animation:sweepv 4s linear infinite}
+@keyframes sweepv{to{top:110%}}
+.rec,.clk,.chn{position:absolute;font:700 12px/1 ui-monospace,Menlo,monospace;color:#fff;background:#000a;padding:6px 9px;border-radius:6px;letter-spacing:.04em}
+.rec{top:10px;left:10px;display:flex;align-items:center;gap:6px}.rec b{width:9px;height:9px;border-radius:50%;background:#ff3b3b;box-shadow:0 0 8px #ff3b3b;animation:bl 1.2s infinite}
+.clk{bottom:10px;right:10px}.chn{bottom:10px;left:10px;font-weight:500;opacity:.9}
+.neck{width:10%;height:34px;margin:0 auto;background:linear-gradient(90deg,#3a465e,#7a88a3,#3a465e)}
+.base{width:38%;height:12px;margin:0 auto;border-radius:6px 6px 14px 14px;background:linear-gradient(#8592ab,#2c3850);box-shadow:0 18px 30px #0009}
+.camcard{position:absolute;right:0;top:0;width:30%;aspect-ratio:1;border-radius:22px;background:#fff;box-shadow:0 30px 60px #0009,0 0 0 1px #ffffff30;display:grid;place-items:center;animation:float 5s ease-in-out infinite}
+.camcard img{width:82%;height:82%;object-fit:contain}
+.stat{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:#0d1a35cc;backdrop-filter:blur(8px);border:1px solid #ffffff26;box-shadow:0 16px 40px #0008;color:#fff;font-size:13px}
+.stat b{font-size:22px;color:var(--sig)}.s1{left:-4%;bottom:8%;animation:float 6s 1s ease-in-out infinite}
+.s2{right:2%;bottom:6%;animation:float 7s .5s ease-in-out infinite}.s2 i{width:10px;height:10px;border-radius:50%;background:#3ddc84;box-shadow:0 0 10px #3ddc84}
+@media(max-width:800px){.s1{left:0}.rec,.clk,.chn{font-size:10px;padding:4px 6px}}
 </style>
 <script>
 {
+/* live clock */
+const ck=document.getElementById('clk');if(ck){const t=()=>{const d=new Date();ck.textContent=d.toLocaleDateString('en-GB')+'  '+d.toLocaleTimeString('en-GB')};t();setInterval(t,1000)}
 /* scroll progress */
 const pr=document.getElementById('prog');
 addEventListener('scroll',()=>{const h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
