@@ -348,7 +348,7 @@ function render(){
 const ports=document.getElementById('ports'),pl=document.getElementById('plbl');
 ports.innerHTML=Array.from({length:24},(_,i)=>`<i class="${i<20?'on':''}"></i>`).join('');
 pl.innerHTML=Array.from({length:12},(_,i)=>`<span>D-${String(i+1).padStart(2,'0')}</span>`).join('');
-document.getElementById('fib').innerHTML=['#1f6fd1','#f08a3c','#2ea84a','#8a5a2b','#8c96a3','#ffffff','#e23b3b','#111111','#f2d22e','#7b4fc4','#f27bb8','#22c3e6'].map(c=>`<span style="background:${c}"></span>`).join('');
+document.getElementById('fib').innerHTML=['#1f6fd1','#f08a3c','#2ea84a','#8a5a2b','#8c96a3','#ffffff','#e23b3b','#111111','#f2d22e','#7b4fc4','#22c3e6'].map(c=>`<span style="background:${c}"></span>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
 
 const menu=document.getElementById('menu'),links=document.getElementById('links');
@@ -388,7 +388,7 @@ document.querySelectorAll('.band:not(.hero) h2,.badge,.svc,.pj,.steps li,.chk li
 .orb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.45;pointer-events:none}
 .o1{width:380px;height:380px;background:#22c3e6;top:-120px;right:8%;animation:fl1 14s ease-in-out infinite alternate}
 .o2{width:300px;height:300px;background:#2f6fc0;bottom:-120px;left:-60px;animation:fl2 17s ease-in-out infinite alternate}
-.o3{width:220px;height:220px;background:#7b4fc4;top:40%;left:45%;opacity:.25;animation:fl1 20s ease-in-out infinite alternate-reverse}
+.o3{width:220px;height:220px;background:#1e9bd7;top:40%;left:45%;opacity:.25;animation:fl1 20s ease-in-out infinite alternate-reverse}
 @keyframes fl1{to{transform:translate(-80px,90px) scale(1.15)}}@keyframes fl2{to{transform:translate(120px,-70px) scale(1.2)}}
 .hero h1{background:linear-gradient(90deg,#fff 0%,#fff 40%,#7fe3f7 50%,#fff 60%,#fff 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
 @keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}
